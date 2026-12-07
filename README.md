@@ -164,10 +164,15 @@ npm run demo                  # every project
 npm run demo -- lupira-app    # just one
 ```
 
-`scripts/make-demo.mjs` turns a raw screen recording into the edited demo on
-each project page: a title card, captioned segments of the recording inside a
-phone frame, and an end card with the stack. Every video shares one template,
-each in its own app's brand colour, and each stays well under two minutes.
+`scripts/make-demo.mjs` turns a raw screen recording into an edited demo: a
+title card, captioned segments of the recording inside a phone frame, and an
+end card with the stack. Every video shares one template, each in its own
+app's brand colour, and each stays well under two minutes.
+
+The script only builds. It writes to `demo-videos/`, which is git-ignored and
+outside `public/`, so nothing is deployed or uploaded. To put one on the site,
+open the project in the dashboard and use the *Demo video* and *Video poster*
+uploaders.
 
 The edit lives in the script as data. Each project lists its cuts — source
 seconds, an optional speed-up, and the caption shown over them — so changing a

@@ -8,8 +8,10 @@
  *   npm run demo -- lupira-app        # just one
  *
  * Source recordings live in .raw-assets/videos/<slug>.mp4 (git-ignored).
- * Output goes to public/media/video/<slug>-demo.mp4 and a poster frame to
- * public/media/poster/<slug>-demo.webp.
+ * Output goes to demo-videos/<slug>-demo.mp4 with a poster frame beside it.
+ * That folder is git-ignored and outside public/ on purpose: the videos are
+ * uploaded by hand through the dashboard, never deployed from the repo, and
+ * `npm run upload:media` cannot pick them up.
  *
  * Each `segments` entry is a cut of the source recording: [from, to) in source
  * seconds, an optional speed-up, and the caption shown over it. Captions say
@@ -34,8 +36,8 @@ const run = promisify(execFile);
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SOURCES = path.join(ROOT, ".raw-assets", "videos");
 const WORK = path.join(ROOT, ".raw-assets", "demo-build");
-const OUT_VIDEO = path.join(ROOT, "public", "media", "video");
-const OUT_POSTER = path.join(ROOT, "public", "media", "poster");
+const OUT_VIDEO = path.join(ROOT, "demo-videos");
+const OUT_POSTER = OUT_VIDEO;
 
 const FONT_DIR = process.env.FONT_DIR ?? "C:/Windows/Fonts";
 GlobalFonts.registerFromPath(path.join(FONT_DIR, "segoeuib.ttf"), "SegoeBold");

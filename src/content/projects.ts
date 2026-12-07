@@ -29,7 +29,7 @@ export const projects: Project[] = [
     status: "published",
     repoUrl: "https://github.com/NourEkramy/Food-Deliver-App",
     coverUrl: "/media/food-delivery-app/app-home.webp",
-    videoUrl: "/media/video/food-delivery-app-demo.mp4",
+    videoUrl: "/media/video/food-delivery-app.mp4",
     architecture: {
       name: "MVVM + Cubit, feature-first",
       summary:
@@ -172,7 +172,7 @@ export const projects: Project[] = [
     status: "published",
     repoUrl: "https://github.com/NourEkramy/Recipes-App",
     coverUrl: "/media/recipe-app/app-home.webp",
-    videoUrl: "/media/video/recipe-app-demo.mp4",
+    videoUrl: "/media/video/recipe-app.mp4",
     architecture: {
       name: "Clean Architecture (data / domain / presentation)",
       summary:
@@ -274,7 +274,6 @@ export const projects: Project[] = [
     status: "published",
     repoUrl: "https://github.com/NourEkramy/Lupira-App",
     coverUrl: "/media/lupira-app/screen-028.webp",
-    videoUrl: "/media/video/lupira-app-demo.mp4",
     architecture: {
       name: "Layered screens with shared UI modules",
       summary:

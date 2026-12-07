@@ -93,8 +93,7 @@ export const galleries: Record<string, MediaItem[]> = {
 
 /** Video poster frames, keyed by project slug. */
 export const posters: Record<string, string> = {
-  "food-delivery-app": "/media/poster/food-delivery-app-demo.webp",
-  "recipe-app": "/media/poster/recipe-app-demo.webp",
-  "lupira-app": "/media/poster/lupira-app-demo.webp",
+  "food-delivery-app": "/media/poster/food-delivery-app.webp",
+  "recipe-app": "/media/poster/recipe-app.webp",
   "order-tracking-notifications": "/media/poster/order-tracking-notifications.webp",
 };

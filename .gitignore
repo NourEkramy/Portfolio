@@ -29,16 +29,13 @@ yarn-error.log*
 # vercel
 .vercel
 
-# Demo videos are served from Supabase Storage in production. The edited
-# *-demo.mp4 files from `npm run demo` stay committed as a fallback, so the
-# site works on a fresh clone with no database.
-#
-# These are intermediates of `npm run media`: trimmed recordings the gallery
-# stills are lifted from. The site no longer shows them, so they stay local.
-/public/media/video/food-delivery-app.mp4
-/public/media/video/recipe-app.mp4
-/public/media/poster/food-delivery-app.webp
-/public/media/poster/recipe-app.webp
+# Demo videos are served from Supabase Storage in production, but the
+# transcoded copies are only ~9.6 MB in total, so they stay committed as a
+# fallback - the site works on a fresh clone with no database.
 # Unpacked source archives - regenerate with `npm run media`.
 .raw-assets/
 scripts/tmp/
+
+# Edited demo videos from `npm run demo`. Kept local on purpose: they are
+# uploaded by hand through the dashboard, never deployed from the repo.
+/demo-videos/
