@@ -157,6 +157,33 @@ Raw sources live in `.raw-assets/` (git-ignored). The timestamps for the
 extracted stills are listed in `SOURCES.frames` in that script — change one and
 re-run to swap a screenshot.
 
+### Demo videos
+
+```bash
+npm run demo                  # every project
+npm run demo -- lupira-app    # just one
+```
+
+`scripts/make-demo.mjs` turns a raw screen recording into the edited demo on
+each project page: a title card, captioned segments of the recording inside a
+phone frame, and an end card with the stack. Every video shares one template,
+each in its own app's brand colour, and each stays well under two minutes.
+
+The edit lives in the script as data. Each project lists its cuts — source
+seconds, an optional speed-up, and the caption shown over them — so changing a
+caption or a cut point is a one-line edit and a re-run. Source recordings go in
+`.raw-assets/videos/<slug>.mp4`.
+
+Captions say what the screen shows, and where an engineering decision is on
+screen they name it — only what the code actually does.
+
+**The cuts deliberately skip every frame showing the test account's email,
+phone number, date of birth or password.** Several sit a fraction of a second
+from a side drawer or profile screen, so re-check frames at a tenth-of-a-second
+resolution before moving one.
+
+Rendering uses Segoe UI from `C:/Windows/Fonts`; set `FONT_DIR` elsewhere.
+
 ---
 
 ## Layout

@@ -2,7 +2,7 @@
   "name": "noureldin-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Portfolio of NourEldin Ekramy Saad \u2014 Flutter App Developer",
+  "description": "Portfolio of NourEldin Ekramy Saad — Flutter App Developer",
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",
@@ -14,7 +14,8 @@
     "db:check": "node scripts/check-supabase.mjs",
     "db:setup": "node scripts/run-sql.mjs supabase/schema.sql supabase/seed.sql",
     "db:sql": "node scripts/run-sql.mjs",
-    "db:rls": "node scripts/rls-probe.mjs"
+    "db:rls": "node scripts/rls-probe.mjs",
+    "demo": "node scripts/make-demo.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.5.2",
@@ -35,6 +36,7 @@
     "typescript": "^5.7.3"
   },
   "optionalDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
     "ffmpeg-static": "^5.3.0",
     "pg": "^8.23.0"
   },
